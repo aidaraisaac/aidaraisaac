@@ -1,6 +1,6 @@
 # Bonjour, je suis Aïdara Isaac BANDE
 
-Élève ingénieur en Génie informatique (2ᵉ année du cycle ingénieur) à l’École Polytechnique de Ouagadougou, au Burkina Faso.
+Élève ingénieur en Génie informatique (3ᵉ année du cycle ingénieur) à l’École Polytechnique de Ouagadougou, au Burkina Faso.
 
 Je m’intéresse à l’intelligence artificielle et à la data science : modèles de langage, vision par ordinateur, traitement du langage naturel et aide à la décision. Je développe aussi des applications web et mobiles.
 
